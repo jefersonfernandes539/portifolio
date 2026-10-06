@@ -60,7 +60,6 @@
       }
     }
   },
-
   "experienceSection": {
     "title": "Experience & Education",
     "subtitle": "My professional and academic journey so far.",
@@ -228,6 +227,10 @@
     "project3": {
       "title": "Cartography Backend",
       "description": "The backend system for the Cartography project, responsible for storing, managing, and serving data about cultural organizations and initiatives in Fortaleza. Provides APIs and data processing for the front-end mapping application."
+    },
+    "project4": {
+      "title": "Beach Tur CRM: Tourism Management in Jericoacoara",
+      "description": "Production CRM for the Beach Tur Jeri agency. Brings bookings, sales, vouchers, partners and sellers together in a dashboard with Supabase authentication, dynamic tables and chart-based reports."
     }
   },
   "contact": {

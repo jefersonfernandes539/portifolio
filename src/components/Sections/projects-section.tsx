@@ -27,7 +27,7 @@ const projects: {
     tags: ["React", "Next.js", "TypeScript", "ShadCN", "C#", "PostgreSQL", "EF ORM"],
     category: "fullstack",
     githubUrl: "https://github.com/jefersonfernandes539/OscFrontend",
-    liveUrl: "https://redemobilize.up.railway.app/",
+    liveUrl: "https://redemobilize.vercel.app/",
   },
   {
     id: 2,
@@ -46,6 +46,15 @@ const projects: {
     category: "backend",
     githubUrl: "https://github.com/jefersonfernandes539/OscBackend",
     liveUrl: "https://redemobilize-backend.up.railway.app/api/onglocation",
+  },
+  {
+    id: 4,
+    key: "project4",
+    image: "/project4.png",
+    tags: ["React", "Next.js", "TypeScript", "ShadCN", "Supabase", "Chart.js"],
+    category: "frontend",
+    githubUrl: "https://github.com/jefersonfernandes539/crm-turfrontend",
+    liveUrl: "https://beachtur.vercel.app/",
   },
 ];
 

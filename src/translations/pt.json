@@ -227,6 +227,10 @@
     "project3": {
       "title": "Backend da Cartografia",
       "description": "O sistema backend do projeto Cartografia, responsável por armazenar, gerenciar e fornecer dados sobre organizações e iniciativas culturais de Fortaleza. Fornece APIs e processamento de dados para a aplicação de mapeamento frontend."
+    },
+    "project4": {
+      "title": "CRM Beach Tur: Gestão de Turismo em Jericoacoara",
+      "description": "CRM em produção para a agência Beach Tur Jeri. Centraliza reservas, vendas, vouchers, parceiros e vendedores em um dashboard com autenticação via Supabase, tabelas dinâmicas e relatórios com gráficos."
     }
   },
   "contact": {
