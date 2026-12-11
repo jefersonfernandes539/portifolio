@@ -1,4 +1,254 @@
 {
+  "hero": {
+    "role": "Custom software development",
+    "tagline": "Systems · Automation · SaaS · Websites",
+    "explore": "Explore",
+    "description": "Systems, automations and websites that take manual work off your operation — from idea to launch.",
+    "cta": "Get a quote",
+    "viewProjects": "See projects",
+    "trust": "No-commitment quote · Remote work"
+  },
+  "whatsapp": {
+    "message": "Hi Jeferson! I saw your portfolio and would like to talk about a project.",
+    "floating": "Message me on WhatsApp"
+  },
+  "services": {
+    "title": "What I can do for your business.",
+    "subtitle": "You talk directly to the developer: I learn your process, propose the solution and deliver it working.",
+    "example": "Example",
+    "items": {
+      "systems": {
+        "title": "Custom systems",
+        "description": "CRMs, admin dashboards and management systems built around your process — not the other way around.",
+        "points": [
+          "User and role-based access control",
+          "Real-time reports and charts",
+          "Integration with the tools you already use"
+        ],
+        "example": "Beach Tur CRM"
+      },
+      "automation": {
+        "title": "Automation & WhatsApp",
+        "description": "Bots, chatbots and integrations that do the repetitive work for you: confirmations, alerts, data collection and spreadsheets.",
+        "points": [
+          "WhatsApp chatbots and notifications",
+          "Workflows with N8N, webhooks and APIs",
+          "RPA bots and web data collection"
+        ],
+        "example": "Shift confirmation via WhatsApp"
+      },
+      "saas": {
+        "title": "SaaS & MVP",
+        "description": "I take your idea off paper: a product with login, plans and dashboard, ready for its first customers.",
+        "points": [
+          "Many companies on one platform (multi-tenant)",
+          "Plans, teams and permissions",
+          "Deployment and a structure ready to grow"
+        ],
+        "example": "Cardápio AR"
+      },
+      "sites": {
+        "title": "Websites & landing pages",
+        "description": "Fast, good-looking websites that are easy to find on Google, built to turn visitors into leads.",
+        "points": [
+          "Mobile-friendly layout",
+          "SEO and fast loading",
+          "WhatsApp and form integration"
+        ],
+        "example": "Website for a psychologist"
+      }
+    }
+  },
+  "projects": {
+    "resultLabel": "Result",
+    "title": "Delivered projects.",
+    "subtitle": "Systems in production for companies, startups and the public sector.",
+    "code": "Code",
+    "private": "Private code",
+    "demo": "View project",
+    "viewMore": "More projects on GitHub",
+    "types": {
+      "system": "Management system",
+      "saas": "SaaS",
+      "platform": "Public platform",
+      "site": "Website"
+    },
+    "project1": {
+      "title": "Cultural Cartography: Cultural Organizations of Fortaleza",
+      "description": "Public platform with an interactive map that catalogs and gives visibility to more than 100 cultural organizations and collectives in Fortaleza, with a focus on accessibility."
+    },
+    "project2": {
+      "title": "Professional website for a psychologist",
+      "description": "Website for a healthcare professional with introduction, services and scheduling, ready for a future chatbot integration."
+    },
+    "project4": {
+      "title": "Beach Tur CRM: Tourism Management in Jericoacoara",
+      "description": "Production CRM for the Beach Tur Jeri agency. Brings bookings, sales, vouchers, partners and sellers together in a dashboard with login, dynamic tables and chart-based reports."
+    },
+    "project5": {
+      "title": "Cardápio AR: Digital Menu with 3D and Augmented Reality",
+      "description": "SaaS for restaurants: customers scan the table QR code and see each dish in 3D, at real size, through their phone camera. Includes a restaurant dashboard with plans, team, 3D model uploads and QR code generation."
+    },
+    "online": "online",
+    "launching": "Launching soon",
+    "filters": {
+      "type": "Filter by type",
+      "all": "All",
+      "stack": "Stack",
+      "showing": "Showing {count} of {total} projects",
+      "clear": "Clear filters",
+      "empty": "No project matches this combination. Try removing a filter."
+    },
+    "project6": {
+      "title": "Barbearia do Lobo: Online Booking, Shop and Dashboard",
+      "description": "Website for a barbershop in Fortaleza: customers book in a few taps, buy products with Pix and pick them up at their appointment. Includes a customer area, phone reminders and an owner dashboard with per-barber schedules, walk-ins, stock and revenue. Installs as an app on the phone."
+    }
+  },
+  "ctaBand": {
+    "title": "Want something like this for your business?",
+    "text": "Tell me what you need. The first conversation is free and with no commitment.",
+    "button": "Chat on WhatsApp"
+  },
+  "process": {
+    "title": "How it works.",
+    "subtitle": "A simple, transparent process from first contact to delivery.",
+    "steps": {
+      "1": {
+        "title": "First conversation",
+        "description": "You tell me the problem or the idea. I learn about your business and what needs solving — free and with no commitment."
+      },
+      "2": {
+        "title": "Proposal",
+        "description": "I send scope, timeline and price in writing. You know exactly what you'll get before we start."
+      },
+      "3": {
+        "title": "Development",
+        "description": "Delivered in stages you can follow and test, with room for adjustments along the way."
+      },
+      "4": {
+        "title": "Launch & follow-up",
+        "description": "Deployment, final tweaks and follow-up once everything is live. Maintenance and new features can be arranged."
+      }
+    }
+  },
+  "about": {
+    "title": "Who will take care of your project.",
+    "p1": "I'm <bold>Jeferson Fernandes</bold>, a full stack developer based in Fortaleza, Brazil. For <bold>more than 3 years</bold> I've been building systems for companies, startups and the public sector — from a multi-currency financial platform to projects for the <bold>Ceará State Government</bold>.",
+    "p2": "Working with me, you talk directly to the person building it: no middlemen and nothing lost along the way. I handle everything, from requirements to the published system.",
+    "p3": "My focus is solving the business problem, not just writing code: less manual work, more control over your operation and an online presence that brings in leads.",
+    "clientsLabel": "I've built for",
+    "stats": {
+      "years": {
+        "value": "+3",
+        "label": "years building software"
+      },
+      "orgs": {
+        "value": "100+",
+        "label": "cultural organizations brought online"
+      },
+      "direct": {
+        "value": "1:1",
+        "label": "you talk directly to the developer"
+      }
+    },
+    "careerLink": "Full career history and résumé"
+  },
+  "testimonials": {
+    "label": "Testimonials",
+    "title": "What clients say.",
+    "items": []
+  },
+  "faq": {
+    "title": "Frequently asked questions.",
+    "items": [
+      {
+        "q": "How much does a project cost?",
+        "a": "It depends on the scope. After a quick conversation I send a fixed-price proposal, so there are no surprises along the way."
+      },
+      {
+        "q": "How long does it take?",
+        "a": "A landing page usually takes a few weeks; systems and SaaS vary with the features. The timeline is set in the proposal."
+      },
+      {
+        "q": "Do I need everything figured out to start?",
+        "a": "No. I help turn the idea into a clear scope and suggest where to start to get results sooner while spending less."
+      },
+      {
+        "q": "Do you offer maintenance after delivery?",
+        "a": "Yes. Once the project is live, we can arrange maintenance, fixes and new features."
+      },
+      {
+        "q": "Do you work with clients outside Fortaleza?",
+        "a": "Yes. I work remotely with clients anywhere, with video calls and follow-up over WhatsApp or email."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's talk about your project?",
+    "subtitle": "Briefly tell me what you need. I'll reply with next steps and, if it's a good fit, a proposal.",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "The fastest way to reach me.",
+    "whatsappButton": "Chat on WhatsApp",
+    "orEmail": "Prefer email? Send a message:",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "success": "Message sent successfully!",
+    "error": "Error sending message. Please try again.",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your.email@example.com",
+      "subject": "Project type",
+      "subjectPlaceholder": "E.g. management system, automation, website",
+      "message": "Message",
+      "messagePlaceholder": "Tell me a bit about your business and what you need...",
+      "send": "Send message",
+      "sending": "Sending..."
+    }
+  },
+  "career": {
+    "label": "Career",
+    "role": "Mid-level Full Stack Developer",
+    "title": "Professional journey.",
+    "intro": "Information for recruiters and companies looking for a developer to join their team.",
+    "downloadCV": "Download CV",
+    "backHome": "Back to home",
+    "metaTitle": "Career & Résumé | Jeferson Fernandes",
+    "metaDescription": "Career, experience and résumé of Jeferson Fernandes, mid-level Full Stack Developer (React, Next.js, TypeScript, C# .NET, PostgreSQL)."
+  },
+  "footer": {
+    "description": "Custom systems, automations and websites for companies and startups.",
+    "recruiters": "For recruiters: career & CV",
+    "rightsReserved": "All rights reserved."
+  },
+  "navbar": {
+    "home": "Home",
+    "services": "Services",
+    "projects": "Projects",
+    "process": "Process",
+    "about": "About",
+    "contact": "Contact",
+    "career": "Career",
+    "experience": "Experience",
+    "stack": "Stack",
+    "available": "Booking projects",
+    "hire": "Get a quote",
+    "commands": "Commands (Ctrl+K)"
+  },
+  "metadata": {
+    "title": "Jeferson Fernandes | Custom Systems, Automation & Websites",
+    "description": "Full stack developer from Brazil: management systems, WhatsApp automation, SaaS and websites for companies and startups."
+  },
+  "sections": {
+    "stackLabel": "Stack",
+    "stackHeadline": "Everyday tools.",
+    "work": "Work",
+    "education": "Education",
+    "footerHeadline": "Have a project in mind?",
+    "backToTop": "Top"
+  },
   "aboutSection": {
     "title": "About Me",
     "paragraphs": {
@@ -6,22 +256,6 @@
       "p2": "I work end to end — from gathering requirements to architecture, development and delivery — with React, Next.js, TypeScript, Node.js/NestJS, C# .NET and PostgreSQL.",
       "p3": "I have been the technical lead on the full development of a <bold>multi-currency financial platform (BRL/USD)</bold> and of a cultural mapping platform for the <bold>Government of Ceará</bold>, <italic>Cartografia da Cultura & Rede Mobilize</italic>.",
       "p4": "I hold a degree in <bold>Systems Analysis and Development</bold> from UNIASSELVI and enjoy working with technical autonomy in small teams, taking part in architecture decisions and external integrations."
-    },
-    "whoAmI": {
-      "title": "Who Am I",
-      "paragraphs": {
-        "p1": "Hello! I'm Jeferson Fernandes, a full stack developer passionate about technology. My journey began a few years ago with curiosity about programming, and since then I have been evolving to build modern and functional web applications.",
-        "p2": "I am currently in the 5th semester of Systems Analysis and Development and have worked on projects using technologies such as React, Next.js, TypeScript, .NET, Entity Framework, and relational databases.",
-        "p3": "My focus is to combine performance, usability, and development best practices to deliver solutions that truly make a difference for companies and users.",
-        "p4": "Outside the coding world, I enjoy learning new things, sharing knowledge, and participating in initiatives that strengthen the tech community."
-      },
-      "info": {
-        "name": "Name",
-        "email": "Email",
-        "location": "Location",
-        "availability": "Availability",
-        "availabilityText": "Available for projects"
-      }
     },
     "skills": {
       "title": "My Skills",
@@ -31,33 +265,6 @@
       "mobile": "Mobile",
       "automation": "Automation & Integrations",
       "devops": "DevOps & Tools"
-    },
-    "services": {
-      "title": "Offered Services",
-      "web": {
-        "title": "Web Development",
-        "description": "Creation of responsive, high-performance websites and web applications."
-      },
-      "uiux": {
-        "title": "UI/UX Design",
-        "description": "Design of intuitive interfaces and pleasant user experiences."
-      },
-      "backend": {
-        "title": "Backend Development",
-        "description": "Development of robust APIs and scalable systems."
-      },
-      "database": {
-        "title": "Database Design",
-        "description": "Modeling and optimization of databases for your applications."
-      },
-      "frontend": {
-        "title": "Frontend Development",
-        "description": "Modern interfaces with React, Next.js, and other current technologies."
-      },
-      "consulting": {
-        "title": "Technical Consulting",
-        "description": "Strategic guidance for digital projects and technological solutions."
-      }
     }
   },
   "experienceSection": {
@@ -194,88 +401,6 @@
     "en": "English",
     "pt": "Portuguese"
   },
-  "hero": {
-    "role": "Mid-level Full Stack Developer",
-    "explore": "Explore",
-    "greeting": "Hi, I'm",
-    "words": "Developer,Full,Stack,Web.",
-    "description": "Scalable web apps, automations and multi-tenant systems — end to end, from requirements to deploy.",
-    "viewProjects": "View Projects",
-    "downloadCV": "Download CV"
-  },
-  "projects": {
-    "title": "My Projects",
-    "subtitle": "Check out some of my recent work. Each project is an opportunity for learning and professional growth.",
-    "code": "Code",
-    "demo": "Demo",
-    "viewMore": "See more projects",
-    "categories": {
-      "all": "All",
-      "frontend": "Frontend",
-      "backend": "Backend",
-      "fullstack": "Full Stack",
-      "mobile": "Mobile"
-    },
-    "project1": {
-      "title": "Mapping Culture: NGOs and Cultural Initiatives in Fortaleza",
-      "description": "The **Mapping Culture** initiative aims to **map, document, and give visibility** to over 100 cultural organizations and collectives in Fortaleza. The project seeks to strengthen collaboration networks, highlight cultural methodologies and practices, and gather these experiences in an **interactive digital platform** and an **accessible book**, both built democratically and inclusively."
-    },
-    "project2": {
-      "title": "Professional Portfolio",
-      "description": "The project is a professional portfolio concept for psychologists, featuring appointment scheduling and the potential for scaling with chatbot integration."
-    },
-    "project3": {
-      "title": "Cartography Backend",
-      "description": "The backend system for the Cartography project, responsible for storing, managing, and serving data about cultural organizations and initiatives in Fortaleza. Provides APIs and data processing for the front-end mapping application."
-    },
-    "project4": {
-      "title": "Beach Tur CRM: Tourism Management in Jericoacoara",
-      "description": "Production CRM for the Beach Tur Jeri agency. Brings bookings, sales, vouchers, partners and sellers together in a dashboard with Supabase authentication, dynamic tables and chart-based reports."
-    }
-  },
-  "contact": {
-    "title": "Contact Me",
-    "subtitle": "Have a project in mind or want to discuss job opportunities? I’ll be happy to answer your questions.",
-    "email": "Email",
-    "phone": "Phone",
-    "location": "Location",
-    "success": "Message sent successfully!",
-    "error": "Error sending message. Please try again.",
-    "form": {
-      "name": "Name",
-      "namePlaceholder": "Your name",
-      "email": "Email",
-      "emailPlaceholder": "your.email@example.com",
-      "subject": "Subject",
-      "subjectPlaceholder": "Subject of your message",
-      "message": "Message",
-      "messagePlaceholder": "Your message here...",
-      "send": "Send Message",
-      "sending": "Sending..."
-    }
-  },
-  "navbar": {
-    "contact": "Contact",
-    "home": "Home",
-    "about": "About",
-    "projects": "Projects",
-    "experience": "Experience",
-    "available": "Available",
-    "hire": "Hire Me"
-  },
-  "footer": {
-    "description": "Full stack developer specialized in creating exceptional digital experiences.",
-    "quickLinks": "Quick Links",
-    "home": "Home",
-    "about": "About",
-    "projects": "Projects",
-    "experience": "Experience",
-    "contact": "Contact",
-    "email": "Email",
-    "phone": "Phone",
-    "location": "Location",
-    "rightsReserved": "All rights reserved."
-  },
   "a11y": {
     "github": "Jeferson Fernandes on GitHub",
     "linkedin": "Jeferson Fernandes on LinkedIn",
@@ -285,22 +410,35 @@
     "scrollDown": "Scroll to next section",
     "photoAlt": "Photo of Jeferson Fernandes"
   },
-  "metadata": {
-    "title": "Jeferson Fernandes | Full Stack Developer",
-    "description": "Portfolio of Jeferson Fernandes, a Full Stack developer specialized in React, Next.js, TypeScript, C# and .NET."
+  "metrics": {
+    "title": "This visit",
+    "weight": "Weight"
   },
-  "sections": {
-    "aboutHeadline": "Code that becomes experience.",
-    "stackLabel": "Stack",
-    "stackHeadline": "Everyday tools.",
-    "servicesLabel": "Services",
-    "projectsHeadline": "Projects I've developed.",
-    "experienceHeadline": "The journey so far.",
-    "contactHeadline": "Let's build something together.",
-    "work": "Work",
-    "education": "Education",
-    "footerHeadline": "Thanks for stopping by.",
-    "backToTop": "Top",
-    "menu": "Menu"
+  "palette": {
+    "title": "Command palette",
+    "placeholder": "Search a section or action...",
+    "navigate": "Navigate",
+    "actions": "Actions",
+    "whatsapp": "Chat on WhatsApp",
+    "email": "Send an email",
+    "cv": "Download CV",
+    "empty": "Nothing found.",
+    "move": "move",
+    "select": "open",
+    "galaxy": "Galaxy mode"
+  },
+  "galaxy": {
+    "title": "Galaxy mode",
+    "tagline": "Defeat the invaders of the code galaxy.",
+    "loading": "Loading the avatar…",
+    "hint": "Mouse moves · Click, Space or J attacks · Right-click, Shift or K blocks · Esc exits",
+    "hintTouch": "Drag to move · Tap to attack · Hold the mouse to block",
+    "close": "Close galaxy mode",
+    "lives": "Lives",
+    "best": "Best",
+    "gameOver": "Game over",
+    "restart": "Play again",
+    "block": "Block",
+    "bossDefeated": "Critical bug fixed in production."
   }
 }

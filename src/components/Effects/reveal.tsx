@@ -3,8 +3,10 @@
 import { useRef } from "react";
 import { motion, useScroll, useSpring } from "motion/react";
 import { cn } from "@/lib/utils";
+import { ScrambleText } from "./scramble-text";
 
-/** Conteúdo que surge com blur + subida ao entrar na tela. */
+/** Conteúdo que surge com fade + subida ao entrar na tela.
+ * Sem blur de propósito: filter é caro de pintar e derruba o FPS no celular. */
 export function Reveal({
   children,
   className,
@@ -16,8 +18,8 @@ export function Reveal({
 }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 24, filter: "blur(8px)" }}
-      whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+      initial={{ opacity: 0, y: 24 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-80px" }}
       transition={{ duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] }}
       className={className}
@@ -45,7 +47,7 @@ export function SectionHeader({
     <div className={cn("mb-14 max-w-3xl", className)}>
       <Reveal>
         <p className="label-mono text-sky-glow mb-5">
-          {index} / {label}
+          <ScrambleText text={`${index} / ${label}`} />
         </p>
       </Reveal>
       <Reveal delay={0.08}>

@@ -46,3 +46,39 @@ export function useGraphics() {
 
   return state;
 }
+
+/**
+ * true só depois que a página carregou e o navegador ficou ocioso.
+ * Os efeitos em WebGL (three.js) esperam por isso para não disputar
+ * download e CPU com o conteúdo na primeira carga.
+ */
+export function usePageIdle() {
+  const [idle, setIdle] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    let idleId: number | undefined;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+
+    const markIdle = () => !cancelled && setIdle(true);
+    const schedule = () => {
+      if ("requestIdleCallback" in window) {
+        idleId = window.requestIdleCallback(markIdle, { timeout: 1500 });
+      } else {
+        timer = setTimeout(markIdle, 300);
+      }
+    };
+
+    if (document.readyState === "complete") schedule();
+    else window.addEventListener("load", schedule, { once: true });
+
+    return () => {
+      cancelled = true;
+      window.removeEventListener("load", schedule);
+      if (idleId !== undefined) window.cancelIdleCallback(idleId);
+      if (timer) clearTimeout(timer);
+    };
+  }, []);
+
+  return idle;
+}

@@ -143,3 +143,31 @@ body {
     radial-gradient(1px 1px at 92% 44%, #f472b699, transparent);
   background-size: 480px 480px;
 }
+
+/* Entrada em CSS puro: roda já na primeira pintura, sem esperar o JavaScript.
+   Usada no topo da página, onde o conteúdo precisa aparecer o quanto antes. */
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@keyframes enter-down {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+}
+.enter {
+  animation: enter 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+.enter-down {
+  animation: enter-down 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .enter,
+  .enter-down {
+    animation: none;
+  }
+}

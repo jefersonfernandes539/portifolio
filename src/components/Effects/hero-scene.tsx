@@ -406,7 +406,7 @@ function Scene({
         width={width}
         dot={dot}
         animate={animate}
-        count={lite ? 3000 : 7000}
+        count={lite ? 2000 : 7000}
       />
       <Wordmark
         pointer={pointer}
@@ -415,7 +415,7 @@ function Scene({
         nebulaWidth={width}
         dot={dot}
         animate={animate}
-        step={lite ? 3 : SAMPLE_STEP}
+        step={lite ? 4 : SAMPLE_STEP}
       />
     </>
   );
@@ -460,9 +460,10 @@ export default function HeroScene({ lite = false }: { lite?: boolean }) {
       {fontFamily && (
         <Canvas
           camera={{ position: [0, 0, 6], fov: 50 }}
-          dpr={[1, 1.5]}
+          // Celular: resolução 1x e sem antialias; as partículas já são suaves
+          dpr={lite ? 1 : [1, 1.5]}
           frameloop={inView && !reducedMotion ? "always" : "demand"}
-          gl={{ antialias: true, alpha: true }}
+          gl={{ antialias: !lite, alpha: true, powerPreference: "high-performance" }}
         >
           <Scene
             pointer={pointer}

@@ -97,7 +97,7 @@ export default function CosmosBackground({ lite = false }: { lite?: boolean }) {
     <div className="fixed inset-0 -z-10 pointer-events-none" aria-hidden>
       <Canvas
         camera={{ position: [0, 0, 5], fov: 60 }}
-        dpr={[1, 1.5]}
+        dpr={lite ? 1 : [1, 1.5]}
         frameloop={reducedMotion ? "demand" : "always"}
         gl={{ antialias: false, alpha: true, powerPreference: "low-power" }}
       >
@@ -105,7 +105,7 @@ export default function CosmosBackground({ lite = false }: { lite?: boolean }) {
           <Layer
             key={i}
             {...layer}
-            count={lite ? Math.round(layer.count * 0.45) : layer.count}
+            count={lite ? Math.round(layer.count * 0.3) : layer.count}
           />
         ))}
         <Rig />

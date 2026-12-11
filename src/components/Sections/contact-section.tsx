@@ -2,7 +2,7 @@
 
 import type React from "react";
 import { useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, MessageCircle } from "lucide-react";
 import { Input } from "@/ui/input";
 import { Label } from "@/ui/label";
 import { Textarea } from "@/ui/textarea";
@@ -10,6 +10,7 @@ import emailjs from "@emailjs/browser";
 import { toast } from "sonner";
 import { useTranslations } from "next-intl";
 import { Reveal, SectionHeader } from "@/components/Effects/reveal";
+import { CONTACT, whatsappUrl } from "@/lib/contact";
 
 const fieldClass =
   "rounded-none border-white/15 bg-black/40 text-white placeholder:text-neutral-600 focus-visible:border-sky-glow focus-visible:ring-sky-glow/30";
@@ -17,7 +18,7 @@ const fieldClass =
 export function ContactSection() {
   const t = useTranslations("contact");
   const tNav = useTranslations("navbar");
-  const tSec = useTranslations("sections");
+  const tWa = useTranslations("whatsapp");
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
@@ -65,13 +66,8 @@ export function ContactSection() {
   const contactInfo = [
     {
       label: t("email"),
-      value: "fernandesjeferson539@gmail.com",
-      link: "mailto:fernandesjeferson539@gmail.com",
-    },
-    {
-      label: t("phone"),
-      value: "+55 (85) 99820-2691",
-      link: "tel:+5585998202691",
+      value: CONTACT.email,
+      link: `mailto:${CONTACT.email}`,
     },
     {
       label: t("location"),
@@ -86,18 +82,36 @@ export function ContactSection() {
   ] as const;
 
   return (
-    <section id="contact" className="py-28 md:py-36">
+    <section id="contact" className="py-24 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeader
-          index="04"
+          index="06"
           label={tNav("contact")}
-          title={tSec("contactHeadline")}
+          title={t("title")}
           subtitle={t("subtitle")}
         />
 
         <div className="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
           <Reveal>
-            <ul className="border-t border-white/10">
+            <a
+              href={whatsappUrl(tWa("message"))}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="frame group block p-6 transition-colors hover:bg-emerald-400/[0.04] md:p-8"
+            >
+              <span className="label-mono flex items-center gap-2 text-emerald-400">
+                <MessageCircle className="h-4 w-4" /> {t("whatsappTitle")}
+              </span>
+              <span className="mt-4 block text-2xl font-medium text-white">
+                {CONTACT.phoneDisplay}
+              </span>
+              <span className="mt-2 block text-neutral-400">{t("whatsappText")}</span>
+              <span className="mt-6 inline-flex items-center gap-2 rounded-md bg-emerald-500 px-5 py-3 text-sm font-medium text-black transition-colors group-hover:bg-emerald-400">
+                {t("whatsappButton")}
+                <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </span>
+            </a>
+            <ul className="mt-8 border-t border-white/10">
               {contactInfo.map((info) => (
                 <li key={info.label} className="border-b border-white/10">
                   <a
@@ -124,6 +138,7 @@ export function ContactSection() {
           </Reveal>
 
           <Reveal delay={0.1}>
+            <p className="label-mono mb-4 text-neutral-500">{t("orEmail")}</p>
             <form onSubmit={handleSubmit} className="frame space-y-6 p-6 md:p-8">
               <div className="grid gap-6 md:grid-cols-2">
                 {fields.map((field) => (

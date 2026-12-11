@@ -4,6 +4,7 @@ import { useRef } from "react";
 import { motion, useScroll, useSpring } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Reveal, SectionHeader } from "@/components/Effects/reveal";
+import { listKeys } from "@/lib/i18n-list";
 
 const WORK_IDS = [5, 4, 3, 2, 1]; // mais recente primeiro
 
@@ -28,8 +29,10 @@ export function ExperienceSection() {
       title: t(`work.${id}.role`),
       place: t(`work.${id}.company`),
       period: t(`work.${id}.period`),
-      description: t.raw(`work.${id}.description`) as string[],
-      skills: t.raw(`work.${id}.skills`) as string[],
+      description: listKeys(t, `work.${id}.description`).map((i) =>
+        t(`work.${id}.description.${i}`)
+      ),
+      skills: listKeys(t, `work.${id}.skills`).map((i) => t(`work.${id}.skills.${i}`)),
     };
   }
 
@@ -46,12 +49,12 @@ export function ExperienceSection() {
   }
 
   return (
-    <section id="experience" className="py-28 md:py-36">
+    <section id="experience" className="py-24 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeader
           index="03"
           label={tNav("experience")}
-          title={tSec("experienceHeadline")}
+          title={t("title")}
           subtitle={t("subtitle")}
         />
 

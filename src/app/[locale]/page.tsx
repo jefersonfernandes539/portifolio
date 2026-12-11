@@ -1,47 +1,42 @@
 "use client";
-import dynamic from "next/dynamic";
 import { Footer } from "@/components/Footer/footer";
 import Navbar from "@/components/NavBar/navbar";
-import { CustomCursor } from "@/components/Effects/custom-cursor";
 import { Divider } from "@/components/Effects/reveal";
+import { SiteBackground } from "@/components/Effects/site-background";
+import { WhatsAppButton } from "@/components/Effects/whatsapp-button";
 import { AboutSection } from "@/components/Sections/about-section";
+import { CtaBand } from "@/components/Sections/cta-band";
 import { ContactSection } from "@/components/Sections/contact-section";
-import { ExperienceSection } from "@/components/Sections/experience-section";
+import { FaqSection } from "@/components/Sections/faq-section";
 import { HeroSection } from "@/components/Sections/hero-section";
+import { ProcessSection } from "@/components/Sections/process-section";
 import { ProjectsSection } from "@/components/Sections/projects-section";
-import { useGraphics, useIsDesktop } from "@/lib/use-is-desktop";
+import { ServicesSection } from "@/components/Sections/services-section";
 
-const CosmosBackground = dynamic(
-  () => import("@/components/Effects/cosmos-background"),
-  { ssr: false }
-);
-
+// Home voltada para clientes. A trajetória para recrutadores fica em /carreira.
 export default function Home() {
-  const isDesktop = useIsDesktop();
-  const { webgl, lite } = useGraphics();
-
   return (
     <div className="relative min-h-screen">
-      {/* Fundo cósmico em WebGL; estrelas em CSS só se o aparelho não suportar */}
-      {webgl === true && <CosmosBackground lite={lite} />}
-      {webgl === false && (
-        <div className="fixed inset-0 -z-10 bg-stars opacity-60" aria-hidden />
-      )}
-      {isDesktop && <CustomCursor />}
-
+      <SiteBackground />
       <Navbar />
       <main>
         <HeroSection />
         <Divider />
-        <AboutSection />
+        <ServicesSection />
         <Divider />
         <ProjectsSection />
+        <CtaBand />
         <Divider />
-        <ExperienceSection />
+        <ProcessSection />
+        <Divider />
+        <AboutSection />
+        <Divider />
+        <FaqSection />
         <Divider />
         <ContactSection />
       </main>
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }
